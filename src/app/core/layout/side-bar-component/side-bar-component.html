@@ -1,0 +1,48 @@
+<div class="sidebar">
+
+  <div class="sidebar-brand">
+    <div class="brand-icon">
+      <svg viewBox="0 0 20 20" fill="white" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="10" cy="10" r="8"/>
+      </svg>
+    </div>
+    <span class="brand-name">Easy PG</span>
+  </div>
+
+  <nav class="sidebar-nav">
+    <div class="nav-section">
+      <a *ngFor="let item of mainMenus"
+         [routerLink]="item.route"
+         routerLinkActive="active"
+         class="nav-item">
+        <span class="nav-icon" [innerHTML]="safe(item.icon)"></span>
+        {{ item.label }}
+      </a>
+    </div>
+
+    <hr class="nav-divider"/>
+
+    <div class="nav-section">
+      <a *ngFor="let item of bottomMenus"
+         [routerLink]="item.route"
+         routerLinkActive="active"
+         class="nav-item">
+        <span class="nav-icon" [innerHTML]="safe(item.icon)"></span>
+        {{ item.label }}
+      </a>
+    </div>
+  </nav>
+
+  <div class="sidebar-footer">
+    <button class="upgrade-btn">Upgrade for Free</button>
+    <div class="user-row">
+      <div class="avatar">{{ userInitials }}</div>
+      <div class="user-info">
+        <span class="user-greeting">Welcome back 👋</span>
+        <span class="user-name">{{ userName }}</span>
+      </div>
+      <span class="chevron">›</span>
+    </div>
+  </div>
+
+</div>
