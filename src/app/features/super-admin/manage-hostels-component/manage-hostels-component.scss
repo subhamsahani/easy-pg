@@ -1,0 +1,118 @@
+.page {
+  padding: 24px;
+  background: #f7f8fc;
+  min-height: 100%;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+
+  .page-title { font-size: 20px; font-weight: 500; color: #1a1a2e; margin: 0; }
+  .page-sub   { font-size: 13px; color: #9ca3af; margin-top: 2px; }
+}
+
+.add-btn {
+  background: #5c4fe5 !important;
+  color: #fff !important;
+  border-radius: 8px !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+
+  mat-icon { font-size: 18px; width: 18px; height: 18px; }
+}
+
+.table-card {
+  background: #fff;
+  border: 0.5px solid #e8e8f0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.table-toolbar {
+  padding: 14px 18px;
+  border-bottom: 0.5px solid #f0f0f0;
+
+  .row-count { font-size: 12px; color: #9ca3af; }
+}
+
+.hostel-table {
+  width: 100%;
+
+  .mat-mdc-header-cell {
+    font-size: 12px;
+    color: #9ca3af;
+    font-weight: 400;
+    border-bottom: 0.5px solid #f0f0f0;
+    background: #fafafa;
+    padding: 10px 18px;
+  }
+
+  .mat-mdc-cell {
+    font-size: 13px;
+    color: #374151;
+    border-bottom: 0.5px solid #f7f8fc;
+    padding: 12px 18px;
+  }
+
+  .mat-mdc-row:hover .mat-mdc-cell {
+    background: #fafbff;
+  }
+}
+
+.hostel-name { font-weight: 500; color: #1a1a2e; }
+.hostel-id   { font-size: 11px; color: #9ca3af; margin-top: 1px; }
+
+.type-tag {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 500;
+
+  &.type-male   { background: #e6f1fb; color: #0c447c; }
+  &.type-female { background: #e1f5ee; color: #0f6e56; }
+  &.type-mixed  { background: #faeeda; color: #854f0b; }
+}
+
+.admin-pill {
+  background: #eeecfd;
+  color: #534ab7;
+  border-radius: 5px;
+  padding: 3px 8px;
+  font-size: 12px;
+}
+
+.unassigned { font-size: 12px; color: #9ca3af; }
+
+.status {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 500;
+
+  &.status-active   { background: #eaf3de; color: #3b6d11; }
+  &.status-inactive { background: #fcebeb; color: #a32d2d; }
+  &.status-pending  { background: #faeeda; color: #854f0b; }
+}
+
+.actions {
+  display: flex;
+  gap: 2px;
+
+  .action-edit mat-icon  { color: #534ab7; font-size: 18px; }
+  .action-delete mat-icon { color: #a32d2d; font-size: 18px; }
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px;
+  color: #9ca3af;
+  font-size: 14px;
+}
